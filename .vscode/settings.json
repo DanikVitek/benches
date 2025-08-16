@@ -1,0 +1,10 @@
+{
+    "cSpell.words": [
+        "zbench"
+    ],
+    "zig.testArgs": [
+        "build",
+        "test",
+        "-Dtest-filter=${filter}"
+    ]
+}
